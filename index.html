@@ -1,1041 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Raphael Adeyemo - Social Media Manager & UI/UX Designer</title>
-
-    <!--
-- favicon
-    -->
-    <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-    <!--
-- custom css link
-    -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
-    <link rel="stylesheet" href="./assets/css/style.css">
-
-    <!--
-- google font link
-    -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adeyemo Raphael | Full-Stack Digital Manager, Designer and Videographer, Lagos</title>
+<meta name="description" content="Digital manager, UI/UX designer, videographer and operations professional in Lagos: SEO, paid ads, design, video and IT.">
+<link rel="shortcut icon" href="./assets/images/logo.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14201a;--paper:#f4f6f0;--forest:#1c4528;--leaf:#4d7c2f;--gold:#e0ab2b;--mute:#56645b;--line:#d5dccf;--sans:"Bricolage Grotesque",system-ui,sans-serif;--serif:Newsreader,Georgia,serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--paper);color:var(--ink);font:400 1.125rem/1.6 var(--serif)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3,.sans{font-family:var(--sans)}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:58px;font:600 .95rem var(--sans)}
+nav{display:flex;gap:1.4rem}nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center;padding:4rem 0 5rem}
+.hero h1{font-weight:800;font-size:clamp(3.4rem,9vw,7.6rem);line-height:.88;letter-spacing:-.045em;color:var(--forest)}
+.hero h1 span{display:block;color:var(--ink)}
+.role{font:600 1.25rem var(--sans);margin:1.6rem 0 .6rem}
+.hero p.lead{max-width:34rem;color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{font:600 1rem var(--sans);padding:.8rem 1.3rem;border-radius:999px;text-decoration:none;border:2px solid var(--forest)}
+.btn.main{background:var(--forest);color:#fff}.btn.main:hover{background:var(--ink);border-color:var(--ink)}
+.btn.alt:hover{background:var(--forest);color:#fff}
+.cvs{margin-top:1.1rem;font:400 .95rem var(--sans);color:var(--mute)}.cvs a{color:var(--forest);font-weight:600}
+.disc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2.2rem 2.5rem}
+.disc h3{font-size:1.3rem;line-height:1.15;margin-bottom:.7rem;padding-top:.8rem;border-top:4px solid var(--gold)}
+.disc ul{padding-left:1.1rem}.disc li{font-size:1rem;margin-bottom:.3rem}.disc li::marker{color:var(--leaf)}
+.sheet{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
+.sheet img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;display:block}
+.sheet img:nth-child(2){margin-top:2.2rem}.sheet img:nth-child(3){margin-top:4.4rem}
+.sheet img:nth-child(4){margin-top:-2.2rem}.sheet img:nth-child(5){margin-top:0}.sheet img:nth-child(6){margin-top:2.2rem}
+section{padding:4.5rem 0}
+h2{font-weight:800;font-size:clamp(2rem,4.5vw,3.2rem);letter-spacing:-.03em;line-height:1;margin-bottom:2rem}
+.band{background:var(--forest);color:#eef3e8}
+.band h2{color:#fff}
+.band .intro{max-width:40rem;color:#c3d3bd;margin:-1rem 0 2.5rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2.5rem}
+.stat b{display:block;font:800 clamp(2.6rem,5vw,4rem)/1 var(--sans);letter-spacing:-.03em;color:var(--gold)}
+.stat span{display:block;margin-top:.5rem;font-size:1rem;color:#c3d3bd}
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:3rem 4rem}
+.job h3{font-size:1.35rem;line-height:1.2}
+.job .meta{font:400 .95rem var(--sans);color:var(--leaf);font-weight:600;margin:.2rem 0 .8rem}
+.job ul{padding-left:1.1rem}.job li{margin-bottom:.35rem;font-size:1.02rem}
+.job li::marker{color:var(--gold)}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.filters button{font:600 .95rem var(--sans);padding:.5rem 1.1rem;border-radius:999px;border:2px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.grid{columns:3 260px;column-gap:1rem}
+.tile{display:block;width:100%;margin:0 0 1rem;padding:0;border:0;background:#fff;border-radius:6px;overflow:hidden;cursor:zoom-in;break-inside:avoid;position:relative}
+.tile img{width:100%;display:block;transition:transform .35s}
+.tile:hover img{transform:scale(1.03)}
+.tile i{position:absolute;right:.6rem;bottom:.6rem;background:var(--ink);color:#fff;font:600 .8rem var(--sans);padding:.2rem .6rem;border-radius:99px;font-style:normal}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem 4rem}
+h3.sub{font-size:1.1rem;margin-bottom:.8rem;padding-bottom:.5rem;border-bottom:2px solid var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}
+.chips li{font:500 .95rem var(--sans);background:#e9eedf;padding:.35rem .9rem;border-radius:99px}
+.list{list-style:none;padding:0}.list li{padding:.55rem 0;border-bottom:1px solid var(--line);font-size:1.02rem}
+.list small{display:block;color:var(--mute);font:400 .9rem var(--sans)}
+.list a{font-weight:500;color:var(--forest)}
+.stack>*+*{margin-top:2.4rem}
+footer{background:var(--ink);color:#e3eadc;padding:4.5rem 0 2.5rem}
+footer h2{color:#fff;font-size:clamp(2.4rem,7vw,5.5rem)}
+footer .links{display:flex;flex-wrap:wrap;gap:.6rem 2rem;font:600 1.1rem var(--sans)}
+footer a{color:var(--gold)}
+footer small{display:block;margin-top:3rem;color:#8fa093;font:400 .9rem var(--sans)}
+dialog{border:0;background:transparent;max-width:100vw;max-height:100vh;width:100%;height:100%;padding:0}
+dialog::backdrop{background:rgba(10,16,12,.92)}
+.lb{display:grid;place-items:center;width:100%;height:100%;padding:3.5rem 4rem}
+.lb img,.lb video{max-width:100%;max-height:100%;border-radius:4px}
+.lb button{position:fixed;background:#fff;color:var(--ink);border:0;border-radius:50%;width:44px;height:44px;font:600 1.3rem var(--sans);cursor:pointer}
+#x{top:1rem;right:1rem}#pv{left:.8rem;top:50%}#nx{right:.8rem;top:50%}
+@media(max-width:860px){.hero,.jobs,.two{grid-template-columns:1fr}.hero{padding-top:2.5rem}nav{gap:.9rem;font-size:.85rem}.lb{padding:3.5rem 1rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
-
 <body>
-
-<!--
-- #MAIN
--->
-
-<main>
-
-    <!--
-- #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-        <div class="sidebar-info">
-
-            <figure class="avatar-box">
-                <img src="./assets/images/my-avatar.jpg" alt="Raphael Adeyemo" width="80" style="border-radius:20px;">
-            </figure>
-
-            <div class="info-content">
-                <h1 class="name" title="Raphael Adeyemo">Raphael Adeyemo</h1>
-
-                <p class="title">Creative Graphic & UI/UX Designer</p>
-
-            </div>
-
-            <button class="info_more-btn" data-sidebar-btn>
-                <span>Show Contacts</span>
-
-                <ion-icon name="chevron-down"></ion-icon>
-            </button>
-
-        </div>
-
-        <div class="sidebar-info_more">
-
-            <div class="separator"></div>
-
-            <ul class="contacts-list">
-
-                <li class="contact-item">
-
-                    <div class="icon-box">
-                        <ion-icon name="mail-outline"></ion-icon>
-                    </div>
-
-                    <div class="contact-info">
-                        <p class="contact-title">Email</p>
-
-                        <a href="mailto:rooda43@gmail.com" class="contact-link">rooda43@gmail.com</a>
-                    </div>
-
-                </li>
-
-                <li class="contact-item">
-
-                    <div class="icon-box">
-                        <ion-icon name="phone-portrait-outline"></ion-icon>
-                    </div>
-
-                    <div class="contact-info">
-                        <p class="contact-title">Phone</p>
-
-                        <a href="tel:+12133522795" class="contact-link">+234 (813) 959-3700</a>
-                    </div>
-
-                </li>
-
-                <li class="contact-item">
-
-                    <div class="icon-box">
-                        <ion-icon name="location-outline"></ion-icon>
-                    </div>
-
-                    <div class="contact-info">
-                        <p class="contact-title">Location</p>
-
-                        <address>Ago Palace Way Okota, Lagos State Nigeria.</address>
-                    </div>
-
-                </li>
-
-            </ul>
-
-            <div class="separator"></div>
-
-            <a href="./assets/Adeyemo_Raphael_CV.pdf" download="Adeyemo Raphael CV.pdf" class="form-btn" type="submit">
-                <ion-icon name="cloud-download-outline"></ion-icon>
-                <span>Download CV</span>
-            </a>
-
-            <ul class="social-list">
-
-                <li class="social-item">
-                    <a href="https://facebook.com/Cyber1ord" class="social-link" target="_blank">
-                        <ion-icon name="logo-facebook"></ion-icon>
-                    </a>
-                </li>
-
-                <li class="social-item">
-                    <a href="#" class="social-link" target="_blank">
-                        <ion-icon name="logo-twitter"></ion-icon>
-                    </a>
-                </li>
-
-                <li class="social-item">
-                    <a href="#" class="social-link" target="_blank">
-                        <ion-icon name="logo-instagram"></ion-icon>
-                    </a>
-                </li>
-
-                <li class="social-item">
-                    <a href="https://www.linkedin.com/in/cyber1ord/" class="social-link" target="_blank">
-                        <ion-icon name="logo-linkedin"></ion-icon>
-                    </a>
-                </li>
-
-                <li class="social-item">
-                    <a href="https://github.com/Cyber1ord" class="social-link" target="_blank">
-                        <ion-icon name="logo-github"></ion-icon>
-                    </a>
-                </li>
-
-            </ul>
-
-        </div>
-
-    </aside>
-
-
-    <!--
-- #main-content
-    -->
-
-    <div class="main-content">
-
-        <!--
-- #NAVBAR
-        -->
-
-        <nav class="navbar">
-
-            <ul class="navbar-list">
-
-                <li class="navbar-item">
-                    <button class="navbar-link  active" data-nav-link>About</button>
-                </li>
-
-                <li class="navbar-item">
-                    <button class="navbar-link" data-nav-link>Resume</button>
-                </li>
-
-                <li class="navbar-item">
-                    <button class="navbar-link" data-nav-link>Portfolio</button>
-                </li>
-
-                <li class="navbar-item">
-                    <button class="navbar-link" data-nav-link>Contact</button>
-                </li>
-
-            </ul>
-
-        </nav>
-
-
-        <!--
-- #ABOUT
-        -->
-
-        <article class="about  active" data-page="about">
-
-            <header>
-                <h2 class="h2 article-title">About me</h2>
-            </header>
-
-            <section class="about-text">
-                <p>
-                    I am Adeyemo Raphael, a goal-oriented and creative professional specializing in graphic design,
-                    UI/UX design, and graphics design.
-                    I have extensive experience using tools such as Adobe Photoshop, Illustrator, and Da Vinci Resolve
-                    to deliver exceptional results.
-                </p>
-                <p>
-                    My work spans across various domains, including education and logistics, where I have contributed as
-                    a creative lead and project coordinator.
-                    I take pride in turning ideas into visually compelling and functional solutions, ensuring that each
-                    project reflects the unique identity and objectives of my clients.
-                </p>
-            </section>
-
-
-            <!--
-  - service
-            -->
-
-            <section class="service">
-
-                <h3 class="h3 service-title">What i'm doing</h3>
-
-                <ul class="service-list">
-
-                    <li class="service-item">
-                        <div class="service-icon-box">
-                            <img src="./assets/images/icon-design.svg" alt="design icon" width="40">
-                        </div>
-                        <div class="service-content-box">
-                            <h4 class="h4 service-item-title">Graphic Design</h4>
-                            <p class="service-item-text">
-                                Expertise in creating visually stunning and impactful designs using Adobe Photoshop and
-                                Illustrator.
-                            </p>
-                        </div>
-                    </li>
-
-                    <li class="service-item">
-                        <div class="service-icon-box">
-                            <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-                        </div>
-                        <div class="service-content-box">
-                            <h4 class="h4 service-item-title">Web Development</h4>
-                            <p class="service-item-text">
-                                High-quality and responsive websites developed using PHP, MySQL, and modern web
-                                frameworks.
-                            </p>
-                        </div>
-                    </li>
-
-                    <li class="service-item">
-                        <div class="service-icon-box">
-                            <img src="./assets/images/icon-app.svg" alt="UI/UX design icon" width="40">
-                        </div>
-                        <div class="service-content-box">
-                            <h4 class="h4 service-item-title">UI/UX Design</h4>
-                            <p class="service-item-text">
-                                Intuitive and user-friendly designs crafted to enhance user experience and engagement.
-                            </p>
-                        </div>
-                    </li>
-
-                    <li class="service-item">
-                        <div class="service-icon-box">
-                            <img src="./assets/images/icon-photo.svg" alt="photography icon" width="40">
-                        </div>
-                        <div class="service-content-box">
-                            <h4 class="h4 service-item-title">Photography</h4>
-                            <p class="service-item-text">
-                                High-quality and professional photography for diverse categories and themes.
-                            </p>
-                        </div>
-                    </li>
-
-                    <li class="service-item">
-                        <div class="service-icon-box">
-                            <img src="./assets/images/icon-photo.svg" alt="videography icon" width="40">
-                        </div>
-                        <div class="service-content-box">
-                            <h4 class="h4 service-item-title">Videography</h4>
-                            <p class="service-item-text">
-                                Professional video production for commercials, events, and personal projects, ensuring
-                                high-quality results.
-                            </p>
-                        </div>
-                    </li>
-
-                    <li class="service-item">
-                        <div class="service-icon-box">
-                            <img src="./assets/images/icon-photo.svg" alt="animation icon" width="40">
-                        </div>
-                        <div class="service-content-box">
-                            <h4 class="h4 service-item-title">Animation</h4>
-                            <p class="service-item-text">
-                                Creative animation services for explainer videos, motion graphics, and dynamic
-                                presentations.
-                            </p>
-                        </div>
-                    </li>
-
-                </ul>
-
-            </section>
-
-
-        </article>
-
-
-        <!--
-- #RESUME
-        -->
-
-        <article class="resume" data-page="resume">
-
-            <header>
-                <h2 class="h2 article-title">Resume</h2>
-            </header>
-
-            <section class="timeline">
-
-                <div class="title-wrapper">
-                    <div class="icon-box">
-                        <ion-icon name="book-outline"></ion-icon>
-                    </div>
-
-                    <h3 class="h3">Education</h3>
-                </div>
-
-                <ol class="timeline-list">
-
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Higher National Diploma (HND Computer Science)</h4>
-                        <span>2014 — 2016</span>
-                        <p class="timeline-text">Kogi State Polytechnic, Lokoja.</p>
-                    </li>
-
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">National Diploma (ND Computer Science)</h4>
-                        <span>2011 — 2013</span>
-                        <p class="timeline-text">Kogi State Polytechnic, Lokoja.</p>
-                    </li>
-
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">West Africa Senior School Certificate (WASSCE)</h4>
-                        <span>2004 — 2010</span>
-                        <p class="timeline-text">St Silas Anglican Secondary School, Omuo-Oke, Ekiti.</p>
-                    </li>
-
-                </ol>
-
-            </section>
-
-
-            <section class="timeline">
-
-                <div class="title-wrapper">
-                    <div class="icon-box">
-                        <ion-icon name="briefcase-outline"></ion-icon>
-                    </div>
-
-                    <h3 class="h3">Work Experience</h3>
-                </div>
-
-                <ol class="timeline-list">
-
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Truck Transit Park Lagos</h4>
-                        <span>2022</span>
-                        <p class="timeline-text">
-                            <strong>Role:</strong> Media Content Creator
-                        <ul class="timeline-text">
-                            <li>Assisting the creative team with the design of promotional materials.</li>
-                            <li>Using social media to engage consumers, respond to questions or complaints, and promote
-                                company initiatives.
-                            </li>
-                            <li>Collaborating with internal departments to establish campaign objectives, complete
-                                tasks, and identify and solve problems.
-                            </li>
-                            <li>Monitoring social media and company website metrics.</li>
-                            <li>Conducting keyword research and employing SEO best practices to optimize content.</li>
-                        </ul>
-                        </p>
-                    </li>
-
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Truck Transit Park Lagos</h4>
-                        <span>2021</span>
-                        <p class="timeline-text">
-                            <strong>Role:</strong> Operation Control Officer
-                        <ul class="timeline-text">
-                            <li>Promoting efficiency by suggesting improved operational procedures.</li>
-                            <li>Communicating with management teams to confirm execution of company processes.</li>
-                            <li>Contributing to the innovation of new features for the OCO platform.</li>
-                            <li>Maintaining positive client and vendor relationships.</li>
-                            <li>Developing and implementing human resources practices.</li>
-                            <li>Monitoring, recording, and reporting traffic status.</li>
-                        </ul>
-                        </p>
-                    </li>
-
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Starville School Abuja</h4>
-                        <span>2019 — 2022</span>
-                        <p class="timeline-text">
-                            <strong>Role:</strong> Assistant ICT Admin
-                        <ul class="timeline-text">
-                            <li>Implemented Safe Exam Browser to reduce exam malpractice.</li>
-                            <li>Trained students for Certiport MOS exams and maintained the school's network.</li>
-                            <li>Upgraded software, provided technical support, and ensured safe internet systems.</li>
-                            <li>Maintained hardware peripherals and supported staff and students.</li>
-                        </ul>
-                        </p>
-                    </li>
-
-
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Applehills Academy Suleja</h4>
-                        <span>2017 — 2018</span>
-                        <p class="timeline-text">
-                            <strong>Role:</strong> ICT/Assistant Admin
-                        <ul class="timeline-text">
-                            <li>Developed a fingerprint attendance system and result compiler using Microsoft Visual
-                                Studio.
-                            </li>
-                            <li>Managed staff recruitment, training, and appointments.</li>
-                            <li>Built a school management website for record-keeping and accounting.</li>
-                            <li>Installed computer systems and taught software usage (Excel, Word, PowerPoint).</li>
-                            <li>Taught Mathematics, Science, and Computer to multiple classes, including Grade 4.</li>
-                        </ul>
-                        </p>
-                    </li>
-
-
-                </ol>
-
-            </section>
-
-            <section class="timeline">
-
-                <div class="title-wrapper">
-                    <div class="icon-box">
-                        <ion-icon name="ribbon-outline"></ion-icon>
-                    </div>
-                    <h3 class="h3">Training Certificates & Extra-Curricular Awards</h3>
-                </div>
-
-                <ol class="timeline-list">
-
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">
-                            National Youth Service Corp, Discharge Certificate
-                        </h4>
-                        <span>December, 2018</span>
-                        <p class="timeline-text">
-                            National Youth Service Corp Suleja, Niger State.
-                        </p>
-                    </li>
-
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Project Coordinator</h4>
-                        <p class="timeline-text">
-                            Anti HIV and AIDS Awareness Group, CDS group of National Youth Service Corps.
-                        </p>
-                    </li>
-
-                </ol>
-
-            </section>
-
-
-            <section class="skill">
-
-                <h3 class="h3 skills-title">My skills</h3>
-
-                <ul class="skills-list content-card">
-
-                    <li class="skills-item">
-                        <div class="title-wrapper">
-                            <h5 class="h5">Adobe Creative Suite</h5>
-                            <data value="90">90%</data>
-                        </div>
-
-                        <div class="skill-progress-bg">
-                            <div class="skill-progress-fill" style="width: 90%;"></div>
-                        </div>
-                    </li>
-
-                    <li class="skills-item">
-                        <div class="title-wrapper">
-                            <h5 class="h5">Web design</h5>
-                            <data value="70">70%</data>
-                        </div>
-
-                        <div class="skill-progress-bg">
-                            <div class="skill-progress-fill" style="width: 80%;"></div>
-                        </div>
-                    </li>
-
-                    <li class="skills-item">
-                        <div class="title-wrapper">
-                            <h5 class="h5">Da Vinci Resolve</h5>
-                            <data value="80">80%</data>
-                        </div>
-
-                        <div class="skill-progress-bg">
-                            <div class="skill-progress-fill" style="width: 80%;"></div>
-                        </div>
-                    </li>
-
-                    <li class="skills-item">
-                        <div class="title-wrapper">
-                            <h5 class="h5">Graphic design</h5>
-                            <data value="70">70%</data>
-                        </div>
-
-                        <div class="skill-progress-bg">
-                            <div class="skill-progress-fill" style="width: 70%;"></div>
-                        </div>
-                    </li>
-
-                    <li class="skills-item">
-                        <div class="title-wrapper">
-                            <h5 class="h5">Branding</h5>
-                            <data value="90">90%</data>
-                        </div>
-
-                        <div class="skill-progress-bg">
-                            <div class="skill-progress-fill" style="width: 90%;"></div>
-                        </div>
-                    </li>
-
-                    <li class="skills-item">
-                        <div class="title-wrapper">
-                            <h5 class="h5">Microsoft Office Suite</h5>
-                            <data value="90">90%</data>
-                        </div>
-
-                        <div class="skill-progress-bg">
-                            <div class="skill-progress-fill" style="width: 90%;"></div>
-                        </div>
-                    </li>
-
-                </ul>
-
-            </section>
-
-        </article>
-
-
-        <!--
-- #PORTFOLIO
-        -->
-
-        <article class="portfolio" data-page="portfolio">
-
-                <header>
-                  <h2 class="h2 article-title">Portfolio</h2>
-                </header>
-
-                <section class="projects">
-
-                  <ul class="filter-list">
-
-                    <li class="filter-item">
-                      <button class="active" data-filter-btn>All</button>
-                    </li>
-
-                    <li class="filter-item">
-                      <button data-filter-btn>Graphics Design</button>
-                    </li>
-
-                    <li class="filter-item">
-                        <button data-filter-btn>Motion Graphics</button>
-                      </li>
-
-                      <li class="filter-item">
-                        <button data-filter-btn>UI/UX Design</button>
-                      </li>
-
-                  </ul>
-
-                  <div class="filter-select-box">
-
-                    <button class="filter-select" data-select>
-
-                      <div class="select-value" data-selecct-value>Select category</div>
-
-                      <div class="select-icon">
-                        <ion-icon name="chevron-down"></ion-icon>
-                      </div>
-
-                    </button>
-
-                    <ul class="select-list">
-
-                      <li class="select-item">
-                        <button data-select-item>All</button>
-                      </li>
-
-                      <li class="select-item">
-                        <button data-select-item>Graphics design</button>
-                      </li>
-
-                      <li class="select-item">
-                        <button data-select-item>Motion Graphics</button>
-                      </li>
-
-                      <li class="select-item">
-                        <button data-select-item>UI/UX Design</button>
-                      </li>
-
-                    </ul>
-
-                  </div>
-
-                  <ul class="project-list">
-
-                    <li class="project-item  active" data-filter-item data-category="graphics design">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-1.jpg">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-1.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="graphics design">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-2.jpg">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-2.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="graphics design">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-3.jpg">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-3.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="ui/ux design">
-                        <a data-fslightbox="portfolio-gallery" href="./assets/images/Tracker.png">
-  
-                          <figure class="project-img">
-                            <div class="project-item-icon-box">
-                              <ion-icon name="eye-outline"></ion-icon>
-                            </div>
-  
-                            <img src="./assets/images/Tracker.png" alt="" loading="lazy">
-                          </figure>
-  
-                        </a>
-                      </li>
-
-                      <li class="project-item  active" data-filter-item data-category="ui/ux design">
-                        <a data-fslightbox="portfolio-gallery" href="./assets/images/OFC.png">
-  
-                          <figure class="project-img">
-                            <div class="project-item-icon-box">
-                              <ion-icon name="eye-outline"></ion-icon>
-                            </div>
-  
-                            <img src="./assets/images/OFC.png" alt="" loading="lazy">
-                          </figure>
-  
-                        </a>
-                      </li>
-
-                      <li class="project-item  active" data-filter-item data-category="ui/ux design">
-                        <a data-fslightbox="portfolio-gallery" href="./assets/images/Car Park.png">
-  
-                          <figure class="project-img">
-                            <div class="project-item-icon-box">
-                              <ion-icon name="eye-outline"></ion-icon>
-                            </div>
-  
-                            <img src="./assets/images/Car Park.png" alt="" loading="lazy">
-                          </figure>
-  
-                        </a>
-                      </li>
-                      
-                      <li class="project-item  active" data-filter-item data-category="ui/ux design">
-                        <a data-fslightbox="portfolio-gallery" href="./assets/images/STP.png">
-  
-                          <figure class="project-img">
-                            <div class="project-item-icon-box">
-                              <ion-icon name="eye-outline"></ion-icon>
-                            </div>
-  
-                            <img src="./assets/images/STP.png" alt="" loading="lazy">
-                          </figure>
-  
-                        </a>
-                      </li>
-                      <li class="project-item  active" data-filter-item data-category="ui ux design">
-                        <a data-fslightbox="portfolio-gallery" href="./assets/images/project-4.jpg">
-  
-                          <figure class="project-img">
-                            <div class="project-item-icon-box">
-                              <ion-icon name="eye-outline"></ion-icon>
-                            </div>
-  
-                            <img src="./assets/images/project-4.jpg" alt="" loading="lazy">
-                          </figure>
-  
-                        </a>
-                      </li>
-                    <li class="project-item  active" data-filter-item data-category="graphics design">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-4.jpg">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-4.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="graphics design">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-5.jpg">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-5.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="graphics design">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-6.jpg">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-6.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="graphics design">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-7.jpg">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-7.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="graphics design">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-8.jpg">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-8.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="motion graphics">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-9.mp4">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-9.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="motion graphics">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-10.mp4">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-10.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="motion graphics">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-11.mp4">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-11.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="motion graphics">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-12.mp4">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-12.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="motion graphics">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-13.mp4">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-13.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="motion graphics">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-14.mp4">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-14.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="motion graphics">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-15.mp4">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-15.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="graphics design">
-                      <a data-fslightbox="portfolio-gallery" href="./assets/images/project-16.jpg">
-
-                        <figure class="project-img">
-                          <div class="project-item-icon-box">
-                            <ion-icon name="eye-outline"></ion-icon>
-                          </div>
-
-                          <img src="./assets/images/project-16.jpg" alt="" loading="lazy">
-                        </figure>
-
-                      </a>
-                    </li>
-
-                  </ul>
-
-                </section>
-
-              </article>
-
-        <!--
-- #CONTACT
-        -->
-        <article class="contact" data-page="contact">
-
-            <header>
-                <h2 class="h2 article-title">Contact</h2>
-            </header>
-
-            <!-- Map Section -->
-            <section class="mapbox" data-mapbox>
-                <figure>
-                    <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15856.47153272641!2d3.2946483792953245!3d6.506759085449442!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8ee97a9d7895%3A0x1f3b4f36aa6ae910!2s21%20Jemtok%20St%2C%20Ilasamaja%2C%20Lagos!5e0!3m2!1sen!2sng!4v1732747126755!5m2!1sen!2sng"
-                        width="400" height="300" loading="lazy"></iframe>
-                </figure>
-            </section>
-
-            <!-- Contact Information -->
-            <section class="contact-info">
-                <h3 class="h3">Get in Touch</h3>
-                <ul class="contacts-list">
-
-                    <li class="contact-item">
-                        <div class="icon-box">
-                            <ion-icon name="mail-outline"></ion-icon>
-                        </div>
-                        <div class="contact-content">
-                            <p class="contact-title">Email</p>
-                            <a href="mailto:rooda43@gmail.com" class="contact-link">rooda43@gmail.com</a>
-                        </div>
-                    </li>
-
-                    <li class="contact-item">
-                        <div class="icon-box">
-                            <ion-icon name="phone-portrait-outline"></ion-icon>
-                        </div>
-                        <div class="contact-content">
-                            <p class="contact-title">Phone</p>
-                            <a href="tel:+2348139593700" class="contact-link">+234 (813) 959-3700</a>
-                        </div>
-                    </li>
-
-                    <li class="contact-item">
-                        <div class="icon-box">
-                            <ion-icon name="location-outline"></ion-icon>
-                        </div>
-                        <div class="contact-content">
-                            <p class="contact-title">Address</p>
-                            <address>Ago Palace Way Okota, Lagos State Nigeria.</address>
-                        </div>
-                    </li>
-
-                </ul>
-            </section>
-
-            <!-- Social Media Links -->
-            <section class="social-media" style="margin-top:20px; margin-bottom:20px">
-                <ul class="social-list">
-                    <li class="social-item">
-                        <a href="https://facebook.com/Cyber1ord" class="social-link" target="_blank">
-                            <ion-icon name="logo-facebook" class="large-icon"></ion-icon>
-                        </a>
-                    </li>
-
-                    <li class="social-item">
-                        <a href="#" class="social-link" target="_blank">
-                            <ion-icon name="logo-twitter" class="large-icon"></ion-icon>
-                        </a>
-                    </li>
-
-                    <li class="social-item">
-                        <a href="#" class="social-link" target="_blank">
-                            <ion-icon name="logo-instagram" class="large-icon"></ion-icon>
-                        </a>
-                    </li>
-
-                    <li class="social-item">
-                        <a href="https://www.linkedin.com/in/cyber1ord/" class="social-link" target="_blank">
-                            <ion-icon name="logo-linkedin" class="large-icon"></ion-icon>
-                        </a>
-                    </li>
-
-                    <li class="social-item">
-                        <a href="https://github.com/Cyber1ord" class="social-link" target="_blank">
-                            <ion-icon name="logo-github" class="large-icon"></ion-icon>
-                        </a>
-                    </li>
-
-                </ul>
-            </section>
-
-        </article>
-
-
-    </div>
-
+<header><div class="wrap"><a href="#top" class="sans" style="text-decoration:none">Adeyemo Raphael</a>
+<nav aria-label="Main"><a href="#skills">What I do</a><a href="#results">Results</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="wrap hero">
+ <div>
+  <h1>Adeyemo <span>Raphael</span></h1>
+  <p class="role">Digital manager, UI/UX designer and videographer in Lagos</p>
+  <p class="lead">I run SEO and paid ads, design interfaces and graphics, shoot and edit video, and keep operations running, then read the numbers to see what to do next. Computer science background, with hands-on IT and people-management experience.</p>
+  <div class="btns"><a class="btn main" href="./assets/cv/Adeyemo_Raphael_CV_Digital-Marketing.pdf" download>Download CV</a><a class="btn alt" href="#work">See my work</a></div>
+  <p class="cvs">Other CV versions: <a href="./assets/cv/Adeyemo_Raphael_CV_UI-UX.pdf" download>UI/UX designer</a>, <a href="./assets/cv/Adeyemo_Raphael_CV_Videographer.pdf" download>Videographer</a>, <a href="./assets/cv/Adeyemo_Raphael_CV_Operations.pdf" download>Operations</a></p>
+ </div>
+ <div class="sheet" aria-hidden="true">
+  <img src="./assets/thumbs/project-2.jpg" alt=""><img src="./assets/thumbs/project-5.jpg" alt=""><img src="./assets/thumbs/project-16.jpg" alt="">
+  <img src="./assets/thumbs/project-7.jpg" alt=""><img src="./assets/thumbs/project-3.jpg" alt=""><img src="./assets/thumbs/project-8.jpg" alt="">
+ </div>
+</div>
+
+<section id="skills"><div class="wrap">
+ <h2>What I do</h2>
+ <div class="disc">
+  <div><h3>Digital marketing and SEO</h3><ul><li>On-page, off-page and technical SEO</li><li>Google Analytics and reporting on traffic, rankings and conversions</li><li>Paid ads on Meta and WhatsApp, plus PPC and email campaigns</li><li>Social strategy across Facebook, X, Instagram, LinkedIn and YouTube</li><li>Affiliate and influencer work, content calendars</li></ul></div>
+  <div><h3>UI/UX and graphic design</h3><ul><li>Wireframes, prototypes and high-fidelity screens in Figma</li><li>User research, usability testing and A/B testing</li><li>UX metrics, UX writing and design guidelines</li><li>Interaction and motion design</li><li>Branding and social graphics in Photoshop, Illustrator and InDesign</li></ul></div>
+  <div><h3>Video and motion</h3><ul><li>Scripting, presenting and shooting product video</li><li>Lighting, sound and camera equipment setup and upkeep</li><li>Editing in Premiere Pro, After Effects and DaVinci Resolve</li><li>Colour grading and correction</li></ul></div>
+  <div><h3>Operations and IT</h3><ul><li>Gate and access control, security screening and traffic flow</li><li>Activity records, incident reports and cross-team coordination</li><li>Network upkeep, hardware and software support</li><li>Exam security (Safe Exam Browser) and Certiport MOS training</li><li>Teaching IT and programming, managing people</li></ul></div>
+ </div>
+</div></section>
+
+<section class="band" id="results" style="margin-top:0"><div class="wrap">
+ <h2>Results from my own channels</h2>
+ <p class="intro">Screenshots from Instagram Insights and Google Search Console. These measure reach and visibility, not sales.</p>
+ <div class="stats">
+  <div class="stat"><b>6,674</b><span>Instagram views in one 30-day period, reaching 887 accounts</span></div>
+  <div class="stat"><b>75.1%</b><span>of those views came from people who don't follow the account</span></div>
+  <div class="stat"><b>54K</b><span>search impressions and 157 clicks on blog content, July to September 2025</span></div>
+ </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+ <h2>Experience</h2>
+ <div class="jobs">
+  <article class="job"><h3>Digital Marketing Manager and SEO Expert</h3><p class="meta">Bintus Art and Everything · 2025</p><ul><li>Lead digital strategy with a focus on SEO and content in many formats: images, video, infographics and blogs.</li><li>Run on-page, off-page and technical SEO, and track traffic, rankings and conversions in Google Analytics.</li><li>Manage PPC, social and email campaigns, affiliate marketing and influencer collaborations.</li><li>Design visuals in Photoshop and Illustrator and keep content calendars.</li></ul></article>
+  <article class="job"><h3>Digital Marketing Manager</h3><p class="meta">Dumchi Fisheris and Foods · 2025</p><ul><li>Create graphics and video, and manage social profiles and posting schedules.</li><li>Write SEO blog posts, landing pages and email copy.</li><li>Run paid ads on Meta and WhatsApp alongside organic work.</li><li>Track traffic, rankings, click-through rate and conversions to adjust the plan.</li></ul></article>
+  <article class="job"><h3>Operation Control Officer</h3><p class="meta">Trucks Transit Parks, Lagos · 2023 to 2025</p><ul><li>Manage and monitor access in and out of the facility so only authorized trucks enter.</li><li>Check truck information against access tickets and direct traffic flow at entry and exit.</li><li>Keep accurate gate and truck logs, and report on gate activity, incidents and damage.</li><li>Coordinate with other departments for smooth gate operation.</li></ul></article>
+  <article class="job"><h3>Product Designer (UI/UX)</h3><p class="meta">Trucks Transit Parks, Lagos · 2021 to 2025</p><ul><li>Designed web and mobile interfaces, from wireframes and prototypes to high-fidelity screens.</li><li>Ran user research and usability testing to shape design decisions.</li><li>Worked with product, development and stakeholders to meet project goals.</li><li>Built and maintained design guidelines and standards.</li></ul></article>
+  <article class="job"><h3>Content Creator Manager and Social Media Content Creator</h3><p class="meta">Trucks Transit Parks, Lagos · 2021 to 2025</p><ul><li>Planned, scripted, presented, shot and edited product video, including lighting, sound and equipment upkeep.</li><li>Ran the social media strategy across Facebook, X, Instagram, LinkedIn and YouTube.</li><li>Researched trends, optimized content with SEO keywords, and replied to the audience.</li><li>Analyzed social and video metrics to guide the next round of content.</li></ul></article>
+  <article class="job"><h3>Video Editor and Graphic Designer</h3><p class="meta">GSASConnect Global Ltd, South Africa · 2023, 3-month contract</p><ul><li>Edited video for social media, campaigns and events.</li><li>Designed graphics, motion graphics and animations that matched each brand.</li><li>Worked with teams to deliver content on brief.</li></ul></article>
+  <article class="job"><h3>Assistant ICT Admin</h3><p class="meta">Starville School, Abuja · 2019 to 2020</p><ul><li>Developed a Safe Exam Browser setup to curb malpractice in computer-based exams.</li><li>Prepared candidates for Certiport MOS exams.</li><li>Maintained the school network and hardware, installed and upgraded software, and supported teachers and pupils.</li><li>Kept internet access safe for children.</li></ul></article>
+  <article class="job"><h3>Programming Instructor</h3><p class="meta">Micromanna, Kaduna · 2017 to 2019</p><ul><li>Delivered training on computer literacy, online safety and software applications.</li><li>Installed, configured and troubleshot hardware and software on PCs and laptops.</li><li>Gave technical help to students, staff and faculty.</li></ul></article>
+ </div>
+</div></section>
+
+<section id="work" style="padding-top:0"><div class="wrap">
+ <h2>Selected work</h2>
+ <div class="filters" role="group" aria-label="Filter work">
+  <button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="g">Graphic design</button><button aria-pressed="false" data-f="m">Motion</button><button aria-pressed="false" data-f="u">UI/UX</button>
+ </div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="about" style="background:#fff"><div class="wrap two">
+ <div class="stack">
+  <div><h3 class="sub">Tools</h3><ul class="chips"><li>Adobe Photoshop</li><li>Adobe Illustrator</li><li>Adobe InDesign</li><li>Adobe Premiere Pro</li><li>Adobe After Effects</li><li>DaVinci Resolve</li><li>Figma</li><li>Microsoft Office</li><li>WordPress</li><li>Rank Math</li></ul></div>
+  <div><h3 class="sub">Education</h3><ul class="list">
+   <li>Higher National Diploma, Computer Science<small>Kogi State Polytechnic, Lokoja</small></li>
+   <li>National Diploma, Computer Science<small>Kogi State Polytechnic, Lokoja</small></li>
+   <li>WASSCE<small>St Silas Anglican Secondary School, Omuo-Oke, Ekiti, 2010</small></li></ul></div>
+  <div><h3 class="sub">Outside work</h3><ul class="chips"><li>Photography</li><li>Drawing</li><li>Books</li></ul></div>
+ </div>
+ <div class="stack">
+  <div><h3 class="sub">Websites I've worked on</h3><ul class="list">
+   <li><a href="https://ubcabling.com" target="_blank" rel="noopener">ubcabling.com</a><small>Cabling, security cameras, TV mounting, A/V and managed services</small></li>
+   <li><a href="https://dumchifoods.biz" target="_blank" rel="noopener">dumchifoods.biz</a><small>Staples, spices and soup essentials</small></li>
+   <li><a href="https://bintusartandeverything.com" target="_blank" rel="noopener">bintusartandeverything.com</a><small>Digital marketing firm that builds online presence and sources digital talent</small></li>
+   <li><a href="https://shopisimply.com.ng" target="_blank" rel="noopener">shopisimply.com.ng</a><small>Online store</small></li>
+   <li><a href="https://loviz.ng" target="_blank" rel="noopener">loviz.ng</a><small>Online store</small></li></ul></div>
+  <div><h3 class="sub">Training and awards</h3><ul class="list">
+   <li>Software Engineering<small>African Leadership X-perience (ALX), 2024</small></li>
+   <li>Software Development Fundamentals, Introduction to Data Science, HTML5 Development Fundamentals<small>Digital Nigeria, 2022</small></li>
+   <li>Digital Marketing Strategies to Drive Conversions; Serving Customers Using Social Media<small>LinkedIn Learning</small></li>
+   <li>Project Coordinator<small>Anti HIV and AIDS Awareness Group, NYSC community development service group</small></li>
+   <li>National Youth Service Corps discharge certificate<small>NYSC Suleja, Niger State, 2018</small></li></ul></div>
+ </div>
+</div></section>
 </main>
 
+<footer id="contact"><div class="wrap">
+ <h2>Let's talk about your next campaign.</h2>
+ <div class="links"><a href="mailto:rooda43@gmail.com">rooda43@gmail.com</a><a href="tel:+2348139593700">+234 813 959 3700</a>
+ <a href="https://www.linkedin.com/in/cyber1ord/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Cyber1ord" target="_blank" rel="noopener">GitHub</a><a href="https://facebook.com/Cyber1ord" target="_blank" rel="noopener">Facebook</a></div>
+ <small>21 Jemtok Street, Ago Palace, Okota, Lagos State, Nigeria · References available on request</small>
+</div></footer>
 
-<!--
-- custom js link
--->
-<script src="./assets/js/script.js"></script>
+<dialog id="lb" aria-label="Work preview"><div class="lb" id="stage"></div>
+<button id="x" aria-label="Close">×</button><button id="pv" aria-label="Previous">‹</button><button id="nx" aria-label="Next">›</button></dialog>
 
-<!--
-- ionicon link
--->
-<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-<script src="./assets/js/fslightbox.js"></script>
-<!-- Include SweetAlert2 -->
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 <script>
-    fsLightboxInstances['portfolio-gallery'].props.exitFullscreenOnClose = true;
+const L={g:"Graphic design",m:"Motion graphic",u:"UI/UX design"};
+const D=[["project-1.jpg","g"],["project-2.jpg","g"],["project-3.jpg","g"],["project-5.jpg","g"],["project-6.jpg","g"],["project-7.jpg","g"],["project-8.jpg","g"],["project-16.jpg","g"],
+["Tracker.png","u"],["OFC.png","u"],["Car Park.png","u"],["STP.png","u"],["project-4.jpg","u"],
+["project-9.mp4","m"],["project-10.mp4","m"],["project-11.mp4","m"],["project-12.mp4","m"],["project-13.mp4","m"],["project-14.mp4","m"],["project-15.mp4","m"]];
+const slug=f=>f.toLowerCase().replace(/ /g,"-").replace(/\.\w+$/,"");
+const grid=document.getElementById("grid"),lb=document.getElementById("lb"),stage=document.getElementById("stage");
+let shown=[],cur=0;
+D.forEach(([f,c],i)=>{const b=document.createElement("button");b.className="tile";b.dataset.c=c;b.dataset.i=i;
+ b.innerHTML=`<img loading="lazy" src="./assets/thumbs/${slug(f)}.jpg" alt="${L[c]} sample ${i+1}">`+(c=="m"?"<i>Video</i>":"");
+ grid.append(b)});
+function open(i){cur=i;const[f,c]=D[i];
+ stage.innerHTML=c=="m"?`<video controls autoplay playsinline src="./assets/images/${f}"></video>`:`<img alt="${L[c]} sample" src="./assets/large/${slug(f)}.jpg">`}
+function step(d){const s=shown.length?shown:D.map((_,i)=>i);const k=(s.indexOf(cur)+d+s.length)%s.length;open(s[k])}
+grid.addEventListener("click",e=>{const t=e.target.closest(".tile");if(!t)return;
+ shown=[...grid.children].filter(n=>n.style.display!="none").map(n=>+n.dataset.i);open(+t.dataset.i);lb.showModal()});
+document.querySelector(".filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ document.querySelectorAll(".filters button").forEach(x=>x.setAttribute("aria-pressed",x==b));
+ [...grid.children].forEach(n=>n.style.display=b.dataset.f=="all"||n.dataset.c==b.dataset.f?"":"none")});
+x.onclick=()=>lb.close();pv.onclick=()=>step(-1);nx.onclick=()=>step(1);
+lb.addEventListener("close",()=>stage.innerHTML="");
+lb.addEventListener("click",e=>{if(e.target==lb||e.target==stage)lb.close()});
+lb.addEventListener("keydown",e=>{if(e.key=="ArrowLeft")step(-1);if(e.key=="ArrowRight")step(1)});
 </script>
 </body>
-
 </html>

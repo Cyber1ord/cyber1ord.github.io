@@ -90,8 +90,7 @@ dialog::backdrop{background:rgba(10,16,12,.92)}
   <h1>Adeyemo <span>Raphael</span></h1>
   <p class="role">Digital manager, UI/UX designer and videographer in Lagos</p>
   <p class="lead">I run SEO and paid ads, design interfaces and graphics, shoot and edit video, and keep operations running, then read the numbers to see what to do next. Computer science background, with hands-on IT and people-management experience.</p>
-  <div class="btns"><a class="btn main" href="./assets/cv/Adeyemo_Raphael_CV_Digital-Marketing.pdf" download>Download CV</a><a class="btn alt" href="#work">See my work</a></div>
-  <p class="cvs">Other CV versions: <a href="./assets/cv/Adeyemo_Raphael_CV_UI-UX.pdf" download>UI/UX designer</a>, <a href="./assets/cv/Adeyemo_Raphael_CV_Videographer.pdf" download>Videographer</a>, <a href="./assets/cv/Adeyemo_Raphael_CV_Operations.pdf" download>Operations</a></p>
+  <div class="btns"><a class="btn main" href="./assets/Adeyemo_Raphael_CV.pdf" download>Download CV</a><a class="btn alt" href="#work">See my work</a></div>
  </div>
  <div class="sheet" aria-hidden="true">
   <img src="./assets/thumbs/project-2.jpg" alt=""><img src="./assets/thumbs/project-5.jpg" alt=""><img src="./assets/thumbs/project-16.jpg" alt="">
@@ -179,9 +178,10 @@ dialog::backdrop{background:rgba(10,16,12,.92)}
 
 <script>
 const L={g:"Graphic design",m:"Motion graphic",u:"UI/UX design"};
-const D=[["project-1.jpg","g"],["project-2.jpg","g"],["project-3.jpg","g"],["project-5.jpg","g"],["project-6.jpg","g"],["project-7.jpg","g"],["project-8.jpg","g"],["project-16.jpg","g"],
+const D=[["mda-weekend.png","g"],["mda-receive.png","g"],["smartpay-christmas-quiz.png","g"],["africremit-refer-earn.png","g"],["legaltree-december.png","g"],["africfoundation-aids-day.png","g"],["trmwo-convention-2027.png","g"],["mda-life-wont-wait.png","g"],["trmwo-intercontinental-praise.png","g"],["trmwo-certificate-of-life.png","g"],
+["project-1.jpg","g"],["project-2.jpg","g"],["project-3.jpg","g"],["project-5.jpg","g"],["project-6.jpg","g"],["project-7.jpg","g"],["project-8.jpg","g"],["project-16.jpg","g"],
 ["Tracker.png","u"],["OFC.png","u"],["Car Park.png","u"],["STP.png","u"],["project-4.jpg","u"],
-["project-9.mp4","m"],["project-10.mp4","m"],["project-11.mp4","m"],["project-12.mp4","m"],["project-13.mp4","m"],["project-14.mp4","m"],["project-15.mp4","m"]];
+["mda-who-we-are.mp4","m"],["afin-teaser.mp4","m"],["project-9.mp4","m"],["project-10.mp4","m"],["project-11.mp4","m"],["project-12.mp4","m"],["project-13.mp4","m"],["project-14.mp4","m"],["project-15.mp4","m"]];
 const slug=f=>f.toLowerCase().replace(/ /g,"-").replace(/\.\w+$/,"");
 const grid=document.getElementById("grid"),lb=document.getElementById("lb"),stage=document.getElementById("stage");
 let shown=[],cur=0;
@@ -189,7 +189,7 @@ D.forEach(([f,c],i)=>{const b=document.createElement("button");b.className="tile
  b.innerHTML=`<img loading="lazy" src="./assets/thumbs/${slug(f)}.jpg" alt="${L[c]} sample ${i+1}">`+(c=="m"?"<i>Video</i>":"");
  grid.append(b)});
 function open(i){cur=i;const[f,c]=D[i];
- stage.innerHTML=c=="m"?`<video controls autoplay playsinline src="./assets/images/${f}"></video>`:`<img alt="${L[c]} sample" src="./assets/large/${slug(f)}.jpg">`}
+ stage.innerHTML=c=="m"?`<video controls autoplay playsinline poster="./assets/large/${slug(f)}.jpg" src="./assets/videos/${f}"></video>`:`<img alt="${L[c]} sample" src="./assets/large/${slug(f)}.jpg">`}
 function step(d){const s=shown.length?shown:D.map((_,i)=>i);const k=(s.indexOf(cur)+d+s.length)%s.length;open(s[k])}
 grid.addEventListener("click",e=>{const t=e.target.closest(".tile");if(!t)return;
  shown=[...grid.children].filter(n=>n.style.display!="none").map(n=>+n.dataset.i);open(+t.dataset.i);lb.showModal()});
